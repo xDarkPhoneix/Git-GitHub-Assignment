@@ -3,7 +3,7 @@
 console.log("DEBUG: greetings loaded");
 
 function greet(name) {
-  return "Helo, " + name + "!";
+  return "Hello, " + name + "!";
 }
 
 function shout(text) {
