@@ -1,6 +1,6 @@
 // Returns 4 * side
 function squarePerimeter(side) {
-  return side + 4;
+  return 4 * side;
 }
 
 module.exports = { squarePerimeter };
