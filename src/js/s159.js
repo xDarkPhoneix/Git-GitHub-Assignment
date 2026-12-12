@@ -1,6 +1,6 @@
 // Returns (a + b + c) / 3
 function averageOfThree(a, b, c) {
-  return (a + b + c) / 2;
+  return (a + b + c) / 3;
 }
 
 module.exports = { averageOfThree };
