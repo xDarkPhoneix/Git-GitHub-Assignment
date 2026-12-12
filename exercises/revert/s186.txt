@@ -1,5 +1,4 @@
- HEAD
-Hello, I am BROKEN!!! (edited)
 
-Hello, I am s186
- parent of 54bfda6 ([revert-task] @s186 break greeting (revert this one))
+Hello, I am s186 (edited)
+
+
