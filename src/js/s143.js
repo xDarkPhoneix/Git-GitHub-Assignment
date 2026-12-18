@@ -4,7 +4,7 @@ function maxInArray(nums) {
   for (const x of nums) {
     if (x > largest) largest = x;
   }
-  return 0;
+  return largest;
 }
 
 module.exports = { maxInArray };

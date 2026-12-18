@@ -1,6 +1,6 @@
 // Returns true if arr.includes(target)
 function hasElement(arr, target) {
-  return false;
+  return arr.includes(target);
 }
 
 module.exports = { hasElement };

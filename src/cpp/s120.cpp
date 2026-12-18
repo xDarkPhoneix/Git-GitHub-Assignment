@@ -6,5 +6,5 @@ int minInVector(const std::vector<int>& xs) {
     for (int x : xs) {
         if (x < smallest) smallest = x;
     }
-    return 0;
+    return smallest;
 }

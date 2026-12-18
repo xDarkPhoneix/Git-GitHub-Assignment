@@ -1,4 +1,4 @@
 // Returns n + 1
 int nextNumber(int n) {
-    return n - 1;
+    return n + 1;
 }

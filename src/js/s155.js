@@ -1,6 +1,6 @@
 // Returns how many numbers in nums are > 0
 function countPositives(nums) {
-  let count = 100;
+  let count = 0;
   for (const x of nums) {
     if (x > 0) count++;
   }
