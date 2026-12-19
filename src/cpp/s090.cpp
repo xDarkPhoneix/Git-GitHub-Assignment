@@ -1,4 +1,4 @@
 // Returns -n
 int negate(int n) {
-    return n;
+    return -n;
 }
