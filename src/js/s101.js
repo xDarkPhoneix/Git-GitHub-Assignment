@@ -1,6 +1,6 @@
 // Returns -n
 function negate(n) {
-  return n;
+  return -n;
 }
 
 module.exports = { negate };
