@@ -3,7 +3,7 @@
 // Returns true if target is in xs
 bool containsTarget(const std::vector<int>& xs, int target) {
     for (int x : xs) {
-        if (x == target) return false;
+        if (x == target) return true;
     }
     return false;
 }
