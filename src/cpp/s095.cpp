@@ -1,6 +1,6 @@
 // Returns 1 + 2 + ... + n
 int sumTo(int n) {
-    int total = 1000;
+    int total = 0;
     for (int i = 1; i <= n; i++) {
         total += i;
     }
