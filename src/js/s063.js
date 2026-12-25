@@ -1,6 +1,6 @@
 // Returns weeks * 7
 function weeksToDays(weeks) {
-  return weeks * 10;
+  return weeks * 7;
 }
 
 module.exports = { weeksToDays };
